@@ -1,0 +1,20 @@
+{
+  "name": "bee-todo",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "npm start --prefix client",
+    "dev": "npm run server & npm run client",
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "jest --config server/jest.config.js",
+    "test:client": "npm test --prefix client"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2"
+  }
+}
